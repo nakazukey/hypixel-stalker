@@ -1,0 +1,24 @@
+{
+  "discord": {
+    "token": "YOUR DISCORD TOKEN",
+    "channelId": "YOUR CHANNEL ID",
+    "roleToPing": "YOUR ROLE TO PING"
+  },
+  "minecraft": {
+    "accounts": [
+      {
+        "email": "YOUR EMAIL"
+      },
+      {
+        "email": "YOUR EMAIL"
+      }
+    ],
+    "playersToTrack": [
+  "Italy", "BocaJrs", "Arm", "_Ramly", "Bului", "Joggin6",
+  "MiffedMist", "Skypercane", "TheAdminSlayer", "trinklefish",
+  "DonoChan", "65W", "GameEngine", "Maxaye", "rdrea", "Promer32",
+  "Loeno", "rhwn", "BlockLocked", "Noface100",
+  "Righl", "spindletree", "Spillutvikler"
+]
+  }
+}
